@@ -1,0 +1,17 @@
+{
+  "command.mechanical_integrity.status.header": "[Mechanical Integrity] Status (version %s)",
+  "command.mechanical_integrity.networks": "Kinetic networks: %s active, %s overloaded, %s warning",
+  "command.mechanical_integrity.reload.success": "[Mechanical Integrity] Configuration reloaded.",
+  "command.mechanical_integrity.reload.failure": "[Mechanical Integrity] Failed to reload configuration; check config/mechanical_integrity.json.",
+  "command.mechanical_integrity.reset.success": "[Mechanical Integrity] Alert history cleared.",
+  "command.mechanical_integrity.diagnose.none": "No active kinetic networks found.",
+  "command.mechanical_integrity.diagnose.too_many": "Showing the top %s of %s networks.",
+  "alert.mechanical_integrity.warning": "[Mechanical Integrity] High load on kinetic network in %1$s at %2$s: %3$s",
+  "alert.mechanical_integrity.overloaded": "[Mechanical Integrity] Kinetic network overloaded in %1$s at %2$s: %3$s",
+  "alert.mechanical_integrity.recovered": "[Mechanical Integrity] Kinetic network is back to normal in %1$s at %2$s: %3$s",
+  "tooltip.mechanical_integrity.network_load": "Network load: %s",
+  "tooltip.mechanical_integrity.overloaded": "OVERLOADED",
+  "tooltip.mechanical_integrity.warning": "HIGH LOAD",
+  "update.mechanical_integrity.available": "[Mechanical Integrity] Update available: %s (current: %s)",
+  "update.mechanical_integrity.download": "[Mechanical Integrity] Click here to download the update"
+}

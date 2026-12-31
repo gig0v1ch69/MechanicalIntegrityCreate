@@ -1,0 +1,20 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.gig0v1ch69.mechanicalintegrity.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "InventoryBlockMixin",
+    "CCCopycatBlockMixin",
+    "BlockMixin",
+    "CBCSableCompatMixin",
+    "BlockStateBaseMixin",
+    "BlockPopResourceMixin",
+    "ChainConveyorConnectionPacketMixin",
+    "TableClothDupeMixin",
+    "KineticBlockEntityGoggleMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

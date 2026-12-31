@@ -1,0 +1,17 @@
+{
+  "command.mechanical_integrity.status.header": "[Mechanical Integrity] Статус (версия %s)",
+  "command.mechanical_integrity.networks": "Кинетические сети: %s активных, %s перегружено, %s предупреждений",
+  "command.mechanical_integrity.reload.success": "[Mechanical Integrity] Конфигурация перезагружена.",
+  "command.mechanical_integrity.reload.failure": "[Mechanical Integrity] Не удалось перезагрузить конфигурацию; проверьте config/mechanical_integrity.json.",
+  "command.mechanical_integrity.reset.success": "[Mechanical Integrity] История предупреждений очищена.",
+  "command.mechanical_integrity.diagnose.none": "Активных кинетических сетей не найдено.",
+  "command.mechanical_integrity.diagnose.too_many": "Показаны первые %s из %s сетей.",
+  "alert.mechanical_integrity.warning": "[Mechanical Integrity] Высокая нагрузка на кинетическую сеть в %1$s по координатам %2$s: %3$s",
+  "alert.mechanical_integrity.overloaded": "[Mechanical Integrity] Кинетическая сеть перегружена в %1$s по координатам %2$s: %3$s",
+  "alert.mechanical_integrity.recovered": "[Mechanical Integrity] Нагрузка на кинетическую сеть в %1$s по координатам %2$s вернулась в норму: %3$s",
+  "tooltip.mechanical_integrity.network_load": "Нагрузка на сеть: %s",
+  "tooltip.mechanical_integrity.overloaded": "ПЕРЕГРУЗКА",
+  "tooltip.mechanical_integrity.warning": "ВЫСОКАЯ НАГРУЗКА",
+  "update.mechanical_integrity.available": "[Mechanical Integrity] Доступно обновление: %s (установлено: %s)",
+  "update.mechanical_integrity.download": "[Mechanical Integrity] Нажмите, чтобы скачать обновление"
+}

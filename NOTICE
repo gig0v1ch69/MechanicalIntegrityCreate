@@ -1,0 +1,19 @@
+Mechanical Integrity: Create
+============================
+
+This project is based on and includes code from Create Dupe Fix 1.21.1-1.3:
+
+    https://github.com/gig0v1ch69/create-dupe-fix
+    Create Dupe Fix — Copyright (c) 2026 Kl_Asdk — MIT License
+
+The dupe protection mixins, structure disassembly detection and configuration format
+were adapted from Create Dupe Fix. The original copyright and MIT license notice are
+preserved in the LICENSE file.
+
+New in Mechanical Integrity: Create 1.21.1-1.0.0:
+
+    * Kinetic network stress monitoring with operator alerts
+    * /mechintegrity status, diagnose, reload and reset commands
+    * Engineer's goggles network load readout
+    * Per-fix config switches now honored by every dupe protection mixin
+    * Resilient config loading (defaults merge, non-destructive error handling, atomic save)
