@@ -1,4 +1,6 @@
-# Mechanical Integrity: Create 1.21.1-1.0.0
+# Mechanical Integrity: Create 1.21.1-1.0.0-alpha
+
+> **Статус: alpha.** Это первый тестовый выпуск. Канал релиза на Modrinth — **Alpha**; возможны ошибки и изменения функций до стабильного релиза.
 
 Мод для Minecraft **1.21.1 (NeoForge)**, который следит за целостностью кинетических сетей Create, предупреждает о перегрузке и защищает физические конструкции от дюпа предметов.
 
@@ -87,7 +89,7 @@
 
 ## Установка
 
-1. Скачайте `mechanical_integrity-1.21.1-1.0.0.jar`.
+1. Скачайте `mechanical_integrity-1.21.1-1.0.0-alpha.jar`.
 2. Поместите файл в папку `mods` клиента или сервера.
 3. Запустите игру/сервер — конфиг `config/mechanical_integrity.json` создастся автоматически.
 4. При необходимости отредактируйте конфиг и выполните `/mechintegrity reload`.
@@ -102,7 +104,7 @@
 .\gradlew.bat build
 ```
 
-Готовый JAR: `build/libs/mechanical_integrity-1.21.1-1.0.0.jar`.
+Готовый JAR: `build/libs/mechanical_integrity-1.21.1-1.0.0-alpha.jar`.
 
 Запуск в dev-окружении:
 
@@ -116,6 +118,8 @@
 ## Английская версия
 
 **Mechanical Integrity: Create** is a NeoForge 1.21.1 mod for Create that monitors kinetic network stress, alerts operators about overloaded networks, shows network load in engineer's goggles, and protects Sable/Aeronautics contraptions from item duplication.
+
+> **Status: alpha.** This is the first test release. The Modrinth release channel is **Alpha**; features may change and bugs are possible before the stable release.
 
 ### Features
 

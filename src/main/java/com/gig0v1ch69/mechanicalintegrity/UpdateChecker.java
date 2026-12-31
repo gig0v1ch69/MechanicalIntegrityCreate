@@ -96,24 +96,47 @@ public class UpdateChecker {
     }
 
     private static int compareVersions(String current, String latest) {
-        String[] currentParts = current.replace("-", ".").split("\\.");
-        String[] latestParts = latest.replace("-", ".").split("\\.");
-        int maxLength = Math.max(currentParts.length, latestParts.length);
+        java.util.List<Integer> currentNumbers = numericParts(current);
+        java.util.List<Integer> latestNumbers = numericParts(latest);
+        int maxLength = Math.max(currentNumbers.size(), latestNumbers.size());
         for (int i = 0; i < maxLength; i++) {
-            int c = i < currentParts.length ? parseIntSafe(currentParts[i]) : 0;
-            int l = i < latestParts.length ? parseIntSafe(latestParts[i]) : 0;
+            int c = i < currentNumbers.size() ? currentNumbers.get(i) : 0;
+            int l = i < latestNumbers.size() ? latestNumbers.get(i) : 0;
             if (c != l) {
                 return Integer.compare(c, l);
             }
         }
-        return 0;
+        return Integer.compare(prereleaseRank(current), prereleaseRank(latest));
     }
 
-    private static int parseIntSafe(String value) {
-        try {
-            return Integer.parseInt(value);
-        } catch (NumberFormatException e) {
+    private static java.util.List<Integer> numericParts(String version) {
+        java.util.List<Integer> parts = new java.util.ArrayList<>();
+        for (String segment : version.split("-")) {
+            if (segment.isEmpty() || !Character.isDigit(segment.charAt(0))) {
+                break;
+            }
+            for (String piece : segment.split("\\.")) {
+                try {
+                    parts.add(Integer.parseInt(piece));
+                } catch (NumberFormatException e) {
+                    parts.add(0);
+                }
+            }
+        }
+        return parts;
+    }
+
+    private static int prereleaseRank(String version) {
+        String lower = version.toLowerCase(java.util.Locale.ROOT);
+        if (lower.endsWith("-alpha") || lower.contains("-alpha.")) {
             return 0;
         }
+        if (lower.endsWith("-beta") || lower.contains("-beta.")) {
+            return 1;
+        }
+        if (lower.endsWith("-rc") || lower.contains("-rc.")) {
+            return 2;
+        }
+        return 3;
     }
 }

@@ -10,7 +10,7 @@ The dupe protection mixins, structure disassembly detection and configuration fo
 were adapted from Create Dupe Fix. The original copyright and MIT license notice are
 preserved in the LICENSE file.
 
-New in Mechanical Integrity: Create 1.21.1-1.0.0:
+New in Mechanical Integrity: Create 1.21.1-1.0.0-alpha:
 
     * Kinetic network stress monitoring with operator alerts
     * /mechintegrity status, diagnose, reload and reset commands
